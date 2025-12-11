@@ -1,0 +1,12 @@
+
+const Wrapper = ({children}) => {
+  return(
+
+    <div className="max-w-280 space-y-10 m-auto">
+
+    {children}
+  </div>
+  )
+};
+
+export default (Wrapper);
